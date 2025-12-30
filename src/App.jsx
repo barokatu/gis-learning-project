@@ -122,7 +122,7 @@ function App() {
 
   return (
     <>
-      <h1>Map of Kregenan Village</h1>
+      <h1>Map of Kregenan, Kraksaan, Probolinggo, East Java.</h1>
       <div className="controls" style={{ marginBottom: '10px' }}>
         <button onClick={clearRouting}>Clear Routing</button>
         <p style={{ fontSize: '0.9em', color: '#666' }}>
